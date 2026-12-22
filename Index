@@ -53,14 +53,14 @@
 </head>
 <body>
   <iframe
-    src="https://script.google.com/a/macros/guru.smk.belajar.id/s/AKfycbxkbY5DVzMLwcZiHDzqZO7qw15ZaCfihEfuXNkQNERXKxVKDHE5OzoANDEEssKawAqv9g/exec"
+    src="https://script.google.com/macros/s/AKfycbxkbY5DVzMLwcZiHDzqZO7qw15ZaCfihEfuXNkQNERXKxVKDHE5OzoANDEEssKawAqv9g/exec"
     allow="fullscreen; camera; microphone; clipboard-read; clipboard-write"
     title="SIAKAD & Jadwal Anti Bentrok">
   </iframe>
 
   <div class="fallback-bar" id="fallbackBar">
     <span>Halaman tidak muncul?</span>
-    <a href="https://script.google.com/a/macros/guru.smk.belajar.id/s/AKfycbxkbY5DVzMLwcZiHDzqZO7qw15ZaCfihEfuXNkQNERXKxVKDHE5OzoANDEEssKawAqv9g/exec" target="_blank" rel="noopener">
+    <a href="https://script.google.com/macros/s/AKfycbxkbY5DVzMLwcZiHDzqZO7qw15ZaCfihEfuXNkQNERXKxVKDHE5OzoANDEEssKawAqv9g/exec" target="_blank" rel="noopener">
       Buka Langsung
     </a>
     <button onclick="document.getElementById('fallbackBar').style.display='none'" title="Tutup">✕</button>
