@@ -1,15 +1,69 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SIAKAD Jadwal/title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SIAKAD & Jadwal Anti Bentrok</title>
   <style>
-    body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; }
-    iframe { width: 100%; height: 100%; border: none; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #f8fafc;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+    iframe {
+      width: 100%;
+      height: 100vh;
+      border: none;
+      display: block;
+    }
+    /* Tombol bantuan jika browser/akun belajar.id memblokir iframe */
+    .fallback-bar {
+      position: fixed;
+      bottom: 12px;
+      right: 12px;
+      background: rgba(15, 23, 42, 0.85);
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 9999;
+      backdrop-filter: blur(4px);
+    }
+    .fallback-bar a {
+      color: #93c5fd;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .fallback-bar a:hover { text-decoration: underline; }
+    .fallback-bar button {
+      background: transparent;
+      border: none;
+      color: #cbd5e1;
+      cursor: pointer;
+      font-size: 14px;
+      margin-left: 4px;
+    }
   </style>
 </head>
 <body>
-  <iframe src="https://script.google.com/a/macros/guru.smk.belajar.id/s/AKfycbxkbY5DVzMLwcZiHDzqZO7qw15ZaCfihEfuXNkQNERXKxVKDHE5OzoANDEEssKawAqv9g/exec"></iframe>
+  <iframe
+    src="https://script.google.com/a/macros/guru.smk.belajar.id/s/AKfycbxkbY5DVzMLwcZiHDzqZO7qw15ZaCfihEfuXNkQNERXKxVKDHE5OzoANDEEssKawAqv9g/exec"
+    allow="fullscreen; camera; microphone; clipboard-read; clipboard-write"
+    title="SIAKAD & Jadwal Anti Bentrok">
+  </iframe>
+
+  <div class="fallback-bar" id="fallbackBar">
+    <span>Halaman tidak muncul?</span>
+    <a href="https://script.google.com/a/macros/guru.smk.belajar.id/s/AKfycbxkbY5DVzMLwcZiHDzqZO7qw15ZaCfihEfuXNkQNERXKxVKDHE5OzoANDEEssKawAqv9g/exec" target="_blank" rel="noopener">
+      Buka Langsung
+    </a>
+    <button onclick="document.getElementById('fallbackBar').style.display='none'" title="Tutup">✕</button>
+  </div>
 </body>
 </html>
